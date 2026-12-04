@@ -1,0 +1,11 @@
+{
+ "requested_model": "deepseek/deepseek-r1-0528",
+ "served_model": "deepseek/deepseek-r1-0528",
+ "provider": "SiliconFlow",
+ "finish_reason": "stop",
+ "prompt_tokens": 276,
+ "completion_tokens": 10965,
+ "cost_usd": 0.0240417,
+ "seconds": 455.2,
+ "date_utc": "2026-11-27T00:32:29Z"
+}

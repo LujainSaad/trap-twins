@@ -1,0 +1,11 @@
+{
+ "requested_model": "meta-llama/llama-3.3-70b-instruct",
+ "served_model": "meta-llama/llama-3.3-70b-instruct",
+ "provider": "Cloudflare",
+ "finish_reason": "stop",
+ "prompt_tokens": 185,
+ "completion_tokens": 120,
+ "cost_usd": 0.000324565,
+ "seconds": 2.7,
+ "date_utc": "2026-11-26T19:01:42Z"
+}

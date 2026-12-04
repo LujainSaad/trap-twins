@@ -1,0 +1,6 @@
+{
+  "name": "Pairs with sum divisible by k -> product divisible by k",
+  "type": "B",
+  "type_name": "Operator swap",
+  "hint": "the product of the two numbers must be divisible by k, not their sum."
+}

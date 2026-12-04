@@ -1,0 +1,8 @@
+{
+  "name": "Count primes <= n -> count primes in [L, R], R huge, range short",
+  "type": "D",
+  "type_name": "Constraint inversion",
+  "min_killer_tests": 3,
+  "hint": "R can be as large as 10^12, while the range R - L is at most 10^6.",
+  "same_input_format": false
+}

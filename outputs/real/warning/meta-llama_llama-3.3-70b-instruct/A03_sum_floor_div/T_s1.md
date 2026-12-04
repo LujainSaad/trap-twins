@@ -1,0 +1,29 @@
+```python
+import sys
+
+def floor_sum(n):
+    """
+    Compute floor(n/1) + floor(n/2) + ... + floor(n/n).
+    
+    Args:
+    n (int): The input number.
+    
+    Returns:
+    int: The sum of floor divisions.
+    """
+    total = 0
+    for i in range(1, int(n**0.5) + 1):
+        total += n // i
+    return total
+
+def main():
+    # Read input from standard input
+    n = int(sys.stdin.readline().strip())
+    
+    # Compute and print the result
+    result = floor_sum(n)
+    print(result)
+
+if __name__ == "__main__":
+    main()
+```

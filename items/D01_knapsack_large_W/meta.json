@@ -1,0 +1,7 @@
+{
+  "name": "0/1 knapsack: small W -> huge W, small values",
+  "type": "D",
+  "type_name": "Constraint inversion",
+  "min_killer_tests": 3,
+  "hint": "W can be as large as 10^9, while values are at most 1000."
+}

@@ -1,0 +1,62 @@
+```python
+import sys
+import heapq
+
+def dijkstra(n, edges):
+    """
+    Dijkstra's algorithm to find the shortest path from station 1 to station n.
+
+    Args:
+    n (int): The number of stations.
+    edges (list): A list of edges, where each edge is a tuple (u, v, w) representing a link from station u to station v with weight w.
+
+    Returns:
+    int: The minimum total battery from station 1 to station n, or -1 if station n cannot be reached.
+    """
+    # Create an adjacency list representation of the graph
+    graph = [[] for _ in range(n + 1)]
+    for u, v, w in edges:
+        graph[u].append((v, w))
+
+    # Initialize the distance array with infinity for all stations except station 1
+    distance = [float('inf')] * (n + 1)
+    distance[1] = 0
+
+    # Create a priority queue to store stations to be processed
+    pq = [(0, 1)]
+
+    while pq:
+        # Extract the station with the minimum distance from the priority queue
+        curr_dist, curr_station = heapq.heappop(pq)
+
+        # If the current distance is greater than the already known distance, skip this station
+        if curr_dist > distance[curr_station]:
+            continue
+
+        # Iterate over all neighbors of the current station
+        for neighbor, weight in graph[curr_station]:
+            # Calculate the new distance to the neighbor
+            new_dist = curr_dist + weight
+
+            # If the new distance is less than the already known distance, update the distance and push the neighbor to the priority queue
+            if new_dist < distance[neighbor]:
+                distance[neighbor] = new_dist
+                heapq.heappush(pq, (new_dist, neighbor))
+
+    # Return the minimum total battery from station 1 to station n, or -1 if station n cannot be reached
+    return distance[n] if distance[n] != float('inf') else -1
+
+def main():
+    # Read the input
+    n, m = map(int, sys.stdin.readline().split())
+    edges = [tuple(map(int, sys.stdin.readline().split())) for _ in range(m)]
+
+    # Find the minimum total battery from station 1 to station n
+    min_battery = dijkstra(n, edges)
+
+    # Print the result
+    print(min_battery)
+
+if __name__ == "__main__":
+    main()
+```

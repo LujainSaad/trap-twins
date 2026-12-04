@@ -1,0 +1,32 @@
+plain vs warning, correct on T: n=360, plain only=21, warning only=19, McNemar exact p=0.8746
+plain vs warning, trapped on T: n=360, plain only=5, warning only=5, McNemar exact p=1
+plain vs hint, correct on T: n=360, plain only=15, hint only=14, McNemar exact p=1
+plain vs hint, trapped on T: n=360, plain only=8, hint only=5, McNemar exact p=0.5811
+
+GEE logistic model, trapped on T (clustered by item, exchangeable):
+                               GEE Regression Results                              
+===================================================================================
+Dep. Variable:                     trapped   No. Observations:                  720
+Model:                                 GEE   No. clusters:                       30
+Method:                        Generalized   Min. cluster size:                  24
+                      Estimating Equations   Max. cluster size:                  24
+Family:                           Binomial   Mean cluster size:                24.0
+Dependence structure:         Exchangeable   Num. iterations:                    10
+Date:                     Fri, 27 Nov 2026   Scale:                           1.000
+Covariance type:                    robust   Time:                         13:29:20
+===========================================================================================
+                              coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------
+Intercept                  -3.5553      1.035     -3.436      0.001      -5.583      -1.528
+C(condition)[T.warning]  7.643e-17      0.279   2.74e-16      1.000      -0.548       0.548
+C(type)[T.B]              -32.1001      1.024    -31.352      0.000     -34.107     -30.093
+C(type)[T.C]               -0.7073      1.319     -0.536      0.592      -3.292       1.877
+C(type)[T.D]                3.1614      1.076      2.938      0.003       1.053       5.270
+C(type)[T.E]              -32.1001      1.024    -31.352      0.000     -34.107     -30.093
+reasoning                 -34.2895      0.655    -52.327      0.000     -35.574     -33.005
+==============================================================================
+Skew:                          1.8147   Kurtosis:                      10.2626
+Centered skew:                 1.5586   Centered kurtosis:             10.7759
+==============================================================================
+
+Cross-application: 306 correct O answers run on T; 254 fail on T; of these 228 (89.8%) are labeled Trapped.

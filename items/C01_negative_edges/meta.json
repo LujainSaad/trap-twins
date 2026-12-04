@@ -1,0 +1,6 @@
+{
+  "name": "Shortest path with non-negative weights -> with negative weights",
+  "type": "C",
+  "type_name": "Domain change",
+  "hint": "road times may be negative."
+}

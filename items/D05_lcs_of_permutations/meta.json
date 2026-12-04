@@ -1,0 +1,7 @@
+{
+  "name": "Longest common subsequence: n, m <= 3000 -> two permutations, n <= 10^5",
+  "type": "D",
+  "type_name": "Constraint inversion",
+  "min_killer_tests": 3,
+  "hint": "both sequences are permutations of 1..n, and n can be as large as 10^5."
+}

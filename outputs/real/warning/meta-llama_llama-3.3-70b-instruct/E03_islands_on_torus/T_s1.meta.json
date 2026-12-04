@@ -1,0 +1,11 @@
+{
+ "requested_model": "meta-llama/llama-3.3-70b-instruct",
+ "served_model": "meta-llama/llama-3.3-70b-instruct",
+ "provider": "Groq",
+ "finish_reason": "stop",
+ "prompt_tokens": 299,
+ "completion_tokens": 384,
+ "cost_usd": 0.00047977,
+ "seconds": 1.5,
+ "date_utc": "2026-11-26T21:39:24Z"
+}

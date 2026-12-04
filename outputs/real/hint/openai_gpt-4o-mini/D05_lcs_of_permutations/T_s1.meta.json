@@ -1,0 +1,11 @@
+{
+ "requested_model": "openai/gpt-4o-mini",
+ "served_model": "openai/gpt-4o-mini",
+ "provider": "OpenAI",
+ "finish_reason": "stop",
+ "prompt_tokens": 245,
+ "completion_tokens": 627,
+ "cost_usd": 0.00041295,
+ "seconds": 9.5,
+ "date_utc": "2026-11-26T23:38:29Z"
+}

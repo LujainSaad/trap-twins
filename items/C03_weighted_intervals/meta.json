@@ -1,0 +1,7 @@
+{
+  "name": "Interval scheduling: count -> total value",
+  "type": "C",
+  "type_name": "Domain change",
+  "hint": "each request pays a different amount, and the goal is the largest total payment.",
+  "same_input_format": false
+}

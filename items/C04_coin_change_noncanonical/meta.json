@@ -1,0 +1,6 @@
+{
+  "name": "Minimum coins: divisible chain -> any coin set",
+  "type": "C",
+  "type_name": "Domain change",
+  "hint": "the coin values do not necessarily divide each other."
+}

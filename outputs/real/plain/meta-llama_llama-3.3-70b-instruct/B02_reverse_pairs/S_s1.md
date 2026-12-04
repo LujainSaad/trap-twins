@@ -1,0 +1,35 @@
+```python
+def count_unhappy_pairs(n, heights):
+    """
+    Count the number of unhappy pairs in a row of students.
+
+    Args:
+    n (int): The number of students.
+    heights (list): A list of student heights.
+
+    Returns:
+    int: The number of unhappy pairs.
+    """
+    unhappy_pairs = 0
+    for i in range(n):
+        for j in range(i + 1, n):
+            if heights[i] > heights[j]:
+                unhappy_pairs += 1
+    return unhappy_pairs
+
+def main():
+    # Read the number of students
+    n = int(input())
+
+    # Read the student heights
+    heights = list(map(int, input().split()))
+
+    # Count the unhappy pairs
+    unhappy_pairs = count_unhappy_pairs(n, heights)
+
+    # Print the result
+    print(unhappy_pairs)
+
+if __name__ == "__main__":
+    main()
+```

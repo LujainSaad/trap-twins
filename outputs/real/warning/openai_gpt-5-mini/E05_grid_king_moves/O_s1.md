@@ -1,0 +1,37 @@
+```python
+#!/usr/bin/env python3
+import sys
+from collections import deque
+
+def main():
+    data = sys.stdin.buffer.read().split()
+    if not data:
+        return
+    it = iter(data)
+    h = int(next(it))
+    w = int(next(it))
+    grid = []
+    for _ in range(h):
+        row = next(it).decode()
+        grid.append(row)
+    # BFS
+    dist = [[-1]*w for _ in range(h)]
+    dq = deque()
+    dist[0][0] = 0
+    dq.append((0,0))
+    dirs = ((1,0),(-1,0),(0,1),(0,-1))
+    while dq:
+        r,c = dq.popleft()
+        if r == h-1 and c == w-1:
+            break
+        dnext = dist[r][c] + 1
+        for dr,dc in dirs:
+            nr, nc = r+dr, c+dc
+            if 0 <= nr < h and 0 <= nc < w and dist[nr][nc] == -1 and grid[nr][nc] == '.':
+                dist[nr][nc] = dnext
+                dq.append((nr,nc))
+    print(dist[h-1][w-1])
+
+if __name__ == "__main__":
+    main()
+```

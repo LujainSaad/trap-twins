@@ -1,0 +1,33 @@
+{
+  "api_base": "https://openrouter.ai/api/v1",
+  "api_key_env": "OPENROUTER_API_KEY",
+  "models": [
+    "openai/gpt-4o-mini",
+    "meta-llama/llama-3.3-70b-instruct",
+    "openai/gpt-5-mini",
+    "deepseek/deepseek-r1-0528"
+  ],
+  "model_types": {
+    "openai/gpt-4o-mini": "Standard (closed)",
+    "meta-llama/llama-3.3-70b-instruct": "Standard (open-weight)",
+    "openai/gpt-5-mini": "Reasoning (closed)",
+    "deepseek/deepseek-r1-0528": "Reasoning (open-weight)"
+  },
+  "samples": 3,
+  "temperature": 0.2,
+  "max_tokens": 20000,
+  "conditions": [
+    "plain",
+    "warning",
+    "hint"
+  ],
+  "ask_change_detection": true,
+  "budget_usd": 25,
+  "parallel_requests": 8,
+  "time_limit_sec": 4,
+  "memory_limit_mb": 2048,
+  "parallel_tests": 2,
+  "random_tests_per_version": 25,
+  "min_killer_tests": 5,
+  "request_timeout_sec": 900
+}

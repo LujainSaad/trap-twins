@@ -1,0 +1,7 @@
+{
+  "name": "Geometric series mod m: n <= 10^6 -> n <= 10^18",
+  "type": "A",
+  "type_name": "Constraint scaling",
+  "min_killer_tests": 3,
+  "hint": "n can be as large as 10^18."
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Sum of floor(n/i): n <= 10^6 -> n <= 10^12",
+  "type": "A",
+  "type_name": "Constraint scaling",
+  "min_killer_tests": 3,
+  "hint": "n can be as large as 10^12."
+}

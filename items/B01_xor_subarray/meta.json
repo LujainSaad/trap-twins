@@ -1,0 +1,6 @@
+{
+  "name": "Maximum subarray sum -> maximum subarray xor",
+  "type": "B",
+  "type_name": "Operator swap",
+  "hint": "the problem asks for the bitwise XOR of the subarray, not its sum."
+}

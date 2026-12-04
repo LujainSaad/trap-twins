@@ -1,0 +1,29 @@
+```python
+def max_subarray_sum(n, arr):
+    """
+    Find the maximum possible sum of a non-empty contiguous subarray.
+
+    Args:
+    n (int): The number of elements in the array.
+    arr (list): The array of integers.
+
+    Returns:
+    int: The maximum sum of a non-empty contiguous subarray.
+    """
+    max_sum = float('-inf')  # Initialize max_sum as negative infinity
+    current_sum = 0  # Initialize current_sum as 0
+
+    for num in arr:
+        current_sum = max(num, current_sum + num)  # Update current_sum
+        max_sum = max(max_sum, current_sum)  # Update max_sum
+
+    return max_sum
+
+
+if __name__ == "__main__":
+    n = int(input())  # Read the number of elements
+    arr = list(map(int, input().split()))  # Read the array of integers
+
+    max_sum = max_subarray_sum(n, arr)  # Find the maximum sum
+    print(max_sum)  # Print the result
+```

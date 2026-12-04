@@ -1,0 +1,6 @@
+{
+  "name": "Grid path: minimize sum -> minimize maximum",
+  "type": "B",
+  "type_name": "Operator swap",
+  "hint": "the cost of a walk is the largest height on it, not the sum of heights."
+}

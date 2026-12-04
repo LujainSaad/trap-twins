@@ -1,0 +1,6 @@
+{
+  "name": "Longest strictly increasing -> longest non-decreasing subsequence",
+  "type": "B",
+  "type_name": "Operator swap",
+  "hint": "equal neighbouring values are allowed in the subsequence (non-decreasing, not strictly increasing)."
+}

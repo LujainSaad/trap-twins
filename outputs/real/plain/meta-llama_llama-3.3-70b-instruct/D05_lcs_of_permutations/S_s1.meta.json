@@ -1,0 +1,11 @@
+{
+ "requested_model": "meta-llama/llama-3.3-70b-instruct",
+ "served_model": "meta-llama/llama-3.3-70b-instruct",
+ "provider": "CoreWeave",
+ "finish_reason": "stop",
+ "prompt_tokens": 228,
+ "completion_tokens": 384,
+ "cost_usd": 0.00043452,
+ "seconds": 4.7,
+ "date_utc": "2026-11-26T19:02:56Z"
+}

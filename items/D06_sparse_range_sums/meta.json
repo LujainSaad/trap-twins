@@ -1,0 +1,7 @@
+{
+  "name": "Point update, range sum: n <= 10^5 -> n <= 10^9, few queries",
+  "type": "D",
+  "type_name": "Constraint inversion",
+  "min_killer_tests": 3,
+  "hint": "n can be as large as 10^9, while there are at most 10^5 queries."
+}

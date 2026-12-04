@@ -1,0 +1,6 @@
+{
+  "name": "Count pairs with sum K: sorted input -> unsorted input",
+  "type": "C",
+  "type_name": "Domain change",
+  "hint": "the numbers are not given in sorted order."
+}

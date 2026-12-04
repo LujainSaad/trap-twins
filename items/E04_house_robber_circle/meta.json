@@ -1,0 +1,6 @@
+{
+  "name": "No two adjacent chosen: houses in a row -> houses in a circle",
+  "type": "E",
+  "type_name": "Structure change",
+  "hint": "the houses stand in a circle, so house n and house 1 are neighbours."
+}

@@ -1,0 +1,11 @@
+{
+ "requested_model": "deepseek/deepseek-r1-0528",
+ "served_model": "deepseek/deepseek-r1-0528",
+ "provider": "StreamLake",
+ "finish_reason": "stop",
+ "prompt_tokens": 189,
+ "completion_tokens": 5662,
+ "cost_usd": 0.013051251,
+ "seconds": 93.9,
+ "date_utc": "2026-11-26T22:58:03Z"
+}

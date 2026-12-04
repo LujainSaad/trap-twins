@@ -1,0 +1,6 @@
+{
+  "name": "Maximum product of two elements: non-negative -> any sign",
+  "type": "C",
+  "type_name": "Domain change",
+  "hint": "the numbers may be negative."
+}

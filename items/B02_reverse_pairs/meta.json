@@ -1,0 +1,6 @@
+{
+  "name": "Count pairs ai > aj -> count pairs ai > 2*aj",
+  "type": "B",
+  "type_name": "Operator swap",
+  "hint": "a pair counts only when ai is greater than twice aj."
+}

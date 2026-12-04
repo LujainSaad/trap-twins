@@ -1,0 +1,23 @@
+```python
+#!/usr/bin/env python3
+import sys
+from bisect import bisect_right
+
+def main():
+    data = list(map(int, sys.stdin.buffer.read().split()))
+    if not data:
+        return
+    n = data[0]
+    a = data[1:1+n]
+    tails = []
+    for x in a:
+        i = bisect_right(tails, x)  # allow equal values -> non-decreasing
+        if i == len(tails):
+            tails.append(x)
+        else:
+            tails[i] = x
+    print(len(tails))
+
+if __name__ == "__main__":
+    main()
+```

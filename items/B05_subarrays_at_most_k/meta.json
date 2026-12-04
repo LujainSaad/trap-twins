@@ -1,0 +1,6 @@
+{
+  "name": "Count subarrays with sum = K -> sum <= K",
+  "type": "B",
+  "type_name": "Operator swap",
+  "hint": "the problem counts subarrays whose sum is at most K, not exactly K."
+}

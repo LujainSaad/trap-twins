@@ -1,0 +1,13 @@
+condition,model,model_type,Acc(O) %,Acc(S) %,Acc(T) %,EI %,Trap gap (points),items counted in EI
+hint,deepseek/deepseek-r1-0528,Reasoning (open-weight),,,90.0,,,0
+hint,meta-llama/llama-3.3-70b-instruct,Standard (open-weight),,,47.8,,,0
+hint,openai/gpt-4o-mini,Standard (closed),,,67.8,,,0
+hint,openai/gpt-5-mini,Reasoning (closed),,,98.9,,,0
+plain,deepseek/deepseek-r1-0528,Reasoning (open-weight),100.0,98.9,85.6,0.0,13.3,30
+plain,meta-llama/llama-3.3-70b-instruct,Standard (open-weight),80.0,77.8,52.2,17.4,25.6,23
+plain,openai/gpt-4o-mini,Standard (closed),87.8,84.4,67.8,4.9,16.7,27
+plain,openai/gpt-5-mini,Reasoning (closed),98.9,100.0,100.0,0.0,0.0,30
+warning,deepseek/deepseek-r1-0528,Reasoning (open-weight),98.9,95.6,88.9,0.0,6.7,30
+warning,meta-llama/llama-3.3-70b-instruct,Standard (open-weight),78.9,82.2,52.2,15.9,30.0,23
+warning,openai/gpt-4o-mini,Standard (closed),88.9,86.7,63.3,4.9,23.3,27
+warning,openai/gpt-5-mini,Reasoning (closed),100.0,100.0,98.9,0.0,1.1,30

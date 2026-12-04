@@ -1,0 +1,7 @@
+{
+  "name": "Grid paths with obstacles: small grid -> huge grid, few obstacles",
+  "type": "D",
+  "type_name": "Constraint inversion",
+  "min_killer_tests": 3,
+  "hint": "the grid can be as large as 10^5 by 10^5, while there are at most 2000 blocked cells."
+}

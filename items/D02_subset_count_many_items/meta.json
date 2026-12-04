@@ -1,0 +1,7 @@
+{
+  "name": "Count subsets with sum S: n <= 20 -> n <= 100, small values",
+  "type": "D",
+  "type_name": "Constraint inversion",
+  "min_killer_tests": 3,
+  "hint": "n can be as large as 100, while the numbers and S are small."
+}

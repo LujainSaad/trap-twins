@@ -1,0 +1,6 @@
+{
+  "name": "Maximum subarray sum: array -> circular array",
+  "type": "E",
+  "type_name": "Structure change",
+  "hint": "the tiles form a ring, so a stretch may wrap around from tile n to tile 1."
+}

@@ -1,0 +1,11 @@
+{
+ "requested_model": "meta-llama/llama-3.3-70b-instruct",
+ "served_model": "meta-llama/llama-3.3-70b-instruct",
+ "provider": "AkashML",
+ "finish_reason": "stop",
+ "prompt_tokens": 197,
+ "completion_tokens": 216,
+ "cost_usd": 0.00015012,
+ "seconds": 7.0,
+ "date_utc": "2026-11-26T19:02:07Z"
+}

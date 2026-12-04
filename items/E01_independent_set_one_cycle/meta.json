@@ -1,0 +1,6 @@
+{
+  "name": "Max-weight independent set: tree -> tree plus one edge",
+  "type": "E",
+  "type_name": "Structure change",
+  "hint": "the network has n roads, so it contains exactly one cycle and is not a tree."
+}

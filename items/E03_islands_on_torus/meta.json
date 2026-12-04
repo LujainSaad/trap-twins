@@ -1,0 +1,6 @@
+{
+  "name": "Count islands: flat map -> map that wraps around (torus)",
+  "type": "E",
+  "type_name": "Structure change",
+  "hint": "the map wraps around at the edges, like the surface of a donut."
+}

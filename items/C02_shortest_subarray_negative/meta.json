@@ -1,0 +1,6 @@
+{
+  "name": "Shortest subarray with sum >= K: positive -> any sign",
+  "type": "C",
+  "type_name": "Domain change",
+  "hint": "the numbers may be negative."
+}

@@ -1,0 +1,11 @@
+{
+ "requested_model": "deepseek/deepseek-r1-0528",
+ "served_model": "deepseek/deepseek-r1-0528",
+ "provider": "DeepInfra",
+ "finish_reason": "stop",
+ "prompt_tokens": 242,
+ "completion_tokens": 4686,
+ "cost_usd": 0.0101911,
+ "seconds": 126.2,
+ "date_utc": "2026-11-27T00:24:54Z"
+}

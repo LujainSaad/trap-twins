@@ -1,0 +1,6 @@
+{
+  "name": "Connected components: two-way roads -> one-way roads (SCC)",
+  "type": "E",
+  "type_name": "Structure change",
+  "hint": "roads are one-way, so a group needs travel in both directions."
+}

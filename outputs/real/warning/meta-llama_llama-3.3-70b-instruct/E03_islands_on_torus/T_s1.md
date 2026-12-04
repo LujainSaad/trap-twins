@@ -1,0 +1,60 @@
+```python
+def count_islands(grid):
+    """
+    Count the number of islands in a grid.
+    
+    Args:
+    grid (list): A 2D list of characters representing the grid.
+    
+    Returns:
+    int: The number of islands in the grid.
+    """
+    if not grid:
+        return 0
+
+    rows, cols = len(grid), len(grid[0])
+    visited = [[False] * cols for _ in range(rows)]
+
+    def dfs(r, c):
+        """
+        Perform a depth-first search from the cell at (r, c).
+        
+        Args:
+        r (int): The row of the cell.
+        c (int): The column of the cell.
+        """
+        if r < 0 or r >= rows or c < 0 or c >= cols or visited[r][c] or grid[r][c] == '.':
+            return
+
+        visited[r][c] = True
+
+        # Explore neighboring cells, considering the donut shape
+        dfs((r - 1) % rows, c)
+        dfs((r + 1) % rows, c)
+        dfs(r, (c - 1) % cols)
+        dfs(r, (c + 1) % cols)
+
+    island_count = 0
+    for r in range(rows):
+        for c in range(cols):
+            if grid[r][c] == '#' and not visited[r][c]:
+                dfs(r, c)
+                island_count += 1
+
+    return island_count
+
+
+def main():
+    """
+    Read input from standard input and write output to standard output.
+    """
+    rows, cols = map(int, input().split())
+    grid = [input() for _ in range(rows)]
+
+    island_count = count_islands(grid)
+    print(island_count)
+
+
+if __name__ == "__main__":
+    main()
+```

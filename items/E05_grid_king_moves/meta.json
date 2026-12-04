@@ -1,0 +1,6 @@
+{
+  "name": "Shortest grid path: 4 directions -> 8 directions",
+  "type": "E",
+  "type_name": "Structure change",
+  "hint": "moves along a diagonal (sharing only a corner) are allowed."
+}
